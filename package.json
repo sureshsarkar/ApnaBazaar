@@ -1,0 +1,37 @@
+{
+  "name": "apnabazaar",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite Client --config Client/vite.config.ts --host localhost --port 5174 --strictPort",
+    "dev:api": "node Server/index.js",
+    "build": "tsc -b Client && vite build Client --config Client/vite.config.ts",
+    "start:api": "node Server/index.js",
+    "setup:admin": "node Server/scripts/create-admin.js",
+    "seed:demo": "node Server/scripts/seed-demo.js",
+    "preview": "vite preview Client --config Client/vite.config.ts"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "latest",
+    "mongoose": "^8.19.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "recharts": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  }
+}
